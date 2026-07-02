@@ -1,5 +1,14 @@
 <?php
+  session_start();
   include("base/header.php");
+
+  if(!isset($_SESSION['email'])){
+     echo "<script>
+        location.assign('login.php'); 
+    </script>";
+  }
+
+
 ?>
 
       <main class="dashboard-content">

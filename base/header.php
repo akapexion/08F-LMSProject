@@ -34,15 +34,15 @@ include("./config/db_connection.php");
           <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
           <span class="nav-text">Dashboard</span>
         </a>
-        <a class="nav-link" href="users.html">
+        <a class="nav-link" href="all_users.php">
           <span class="nav-icon"><i class="bi bi-people" aria-hidden="true"></i></span>
           <span class="nav-text">Users</span>
         </a>
-        <a class="nav-link" href="add-user.html">
+        <a class="nav-link" href="add_course.php">
           <span class="nav-icon"><i class="bi bi-person-plus" aria-hidden="true"></i></span>
           <span class="nav-text">Courses</span>
         </a>
-        <a class="nav-link" href="profile.html">
+        <a class="nav-link" href="add_assignment.php">
           <span class="nav-icon"><i class="bi bi-person-badge" aria-hidden="true"></i></span>
           <span class="nav-text">Assignments</span>
         </a>
