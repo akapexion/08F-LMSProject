@@ -1,6 +1,12 @@
-```php
 <?php
+session_start();
 include("base/header.php");
+
+  if(!isset($_SESSION['email'])){
+     echo "<script>
+        location.assign('login.php'); 
+    </script>";
+  }
 
 if(isset($_POST['add_course'])){
     $course_title = $_POST['course_title'];

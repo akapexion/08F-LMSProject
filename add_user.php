@@ -1,6 +1,7 @@
 <?php
 include("base/header.php");
 
+
 if(isset($_POST['add_user'])){
     $fullname = $_POST['fullname'];
     $email = $_POST['email'];

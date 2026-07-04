@@ -1,5 +1,23 @@
 <?php
+session_start();
 include("base/header.php");
+
+ if(!isset($_SESSION['email'])){
+     echo "<script>
+        location.assign('login.php'); 
+    </script>";
+  }
+
+if(isset($_GET['delete'])){
+    $delete_query = "DELETE FROM users WHERE user_id = $_GET[delete]";
+    $execute = mysqli_query($connection_ref, $delete_query);
+
+    echo "<script>
+        location.assign('all_users.php');
+    </script>";
+}
+
+
 ?>
 
 
@@ -43,8 +61,8 @@ include("base/header.php");
                         <td><?php echo $display['user_role']?></td>
                         <td class="text-end">
                         
-                        <button class="btn btn-light btn-sm" type="button">Edit</button>
-                        <button class="btn btn-danger btn-sm" type="button">Delete</button>
+                        <a href="update_user.php?id=<?php echo $display['user_id']?>" class="btn btn-light btn-sm" type="button">Edit</a>
+                        <a href="?delete=<?php echo $display['user_id']?>" class="btn btn-danger btn-sm" type="button">Delete</a>
                         </td>
                     </tr>
 
